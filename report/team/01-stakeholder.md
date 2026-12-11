@@ -1,23 +1,28 @@
 # Bài 1 · Sơ đồ stakeholder và chiến lược
 
-> Nộp 1 ảnh hoặc 1 trang. Cá nhân liệt kê ít nhất 6 stakeholder, sau đó nhóm thống nhất.
+Dự án Shuttle AI đang xin duyệt thử nghiệm mô phỏng 90 ngày với một tổ vận hành, trần chi 18 triệu đồng. Từ sáu góc nhìn đầu vào của nhóm, bản đồ dưới đây bổ sung thêm nhóm chịu tác động khi mở rộng thành 7 stakeholder, bao phủ đủ người quyết định, người dùng, nguồn dữ liệu, người bị ảnh hưởng và bộ phận kỹ thuật, an toàn. Các thái độ đều là giả định ban đầu để đối chiếu và xác nhận trực tiếp trước khi chạy thử.
 
-## Ma trận ảnh hưởng – quan tâm
+## Ma trận ảnh hưởng và quan tâm
 
 | | Quan tâm thấp | Quan tâm cao |
 | --- | --- | --- |
-| **Ảnh hưởng cao** | Giữ hài lòng: [điền] | Quản lý chặt: [điền] |
-| **Ảnh hưởng thấp** | Theo dõi: [điền] | Thông tin đầy đủ: [điền] |
+| **Ảnh hưởng cao** | Giữ hài lòng: Người giữ ngân sách (thận trọng), Trưởng an toàn (thận trọng) | Quản lý chặt: Trưởng vận hành (ủng hộ), Người trực ca (thận trọng) |
+| **Ảnh hưởng thấp** | Theo dõi: Các tổ vận hành khác và ban quản lý tuyến (trung lập) | Thông tin đầy đủ: Kỹ sư mô phỏng (ủng hộ), Người phụ trách bộ đề (trung lập) |
 
-## Đánh giá và chiến lược
+Cách xếp trên tách biệt quyền tác động với mức độ tham gia hằng ngày. Người giữ ngân sách (duyệt trần 18 triệu đồng, cần xác nhận thẩm quyền ký với đơn vị chủ quản) và Trưởng an toàn (duyệt tiêu chí dừng, dành 4 giờ rà soát theo mốc) đều có quyền chấp thuận hoặc chặn đề xuất nhưng không trực tiếp vận hành từng ca, nên thuộc nhóm giữ hài lòng. Ngược lại, Trưởng vận hành và Người trực ca vừa có tác động trực tiếp đến kết quả thử nghiệm, vừa chịu ảnh hưởng rõ vào lịch trực và thao tác hằng ngày, nên cần quản lý chặt. Kỹ sư mô phỏng cùng Người phụ trách bộ đề bám sát hệ thống và dữ liệu đánh giá nhưng không giữ quyền duyệt ngân sách hay nhân sự tổ, nên xếp ở nhóm thông tin đầy đủ. Các tổ vận hành khác và ban quản lý tuyến chỉ chịu ảnh hưởng nếu dự án mở rộng sau ngày 90, do đó tạm xếp vào nhóm theo dõi.
 
-Ghi ít nhất 6 người; xác định Top 2 Champion và Top 2 người thận trọng hoặc Blocker khi có, và hành động cụ thể cho những người quan trọng. Ghi rõ nhãn Champion hoặc thận trọng / Blocker; người không nằm trong bảng có thể ghi ngắn thái độ và được/mất cạnh tên trong ma trận.
+Từ ma trận này, nhóm chọn ra các vai trò ưu tiên để lập chiến lược bên dưới và nối sang phần thuyết phục ở Bài 2. Ở nhóm Champion (ảnh hưởng cao và ủng hộ), mới xác định được một người là Trưởng vận hành (giả định cần xác nhận vì tổ được lợi trực tiếp từ việc giảm công giám sát lặp). Champion thứ hai ở nhóm ảnh hưởng cao hiện chưa xác định đủ do dự án mới dừng ở bước đề xuất; Kỹ sư mô phỏng tuy ủng hộ nhưng ảnh hưởng quyết định thấp hơn, nên nhóm hướng tới thuyết phục Người giữ ngân sách hoặc đại diện đơn vị chủ quản sau khi chốt phạm vi thử. Ở nhóm thận trọng có ảnh hưởng cao, hai ưu tiên hàng đầu là Người giữ ngân sách (được chọn làm người nhận pitch chính ở Bài 2) và Trưởng an toàn; hiện chưa ghi nhận Blocker phản đối cứng. Người trực ca cũng đang thận trọng và thuộc nhóm quản lý chặt nên vẫn có kế hoạch hành động riêng.
 
-| Người / vai trò | Nhóm · thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
+## Bảng đánh giá và chiến lược
+
+| Người / vai trò | Nhóm và thái độ | Được / mất | Mối lo | Hành động tiếp theo | Khi nào |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
-| [điền] | [điền] | [điền] | [điền] | [điền] | [điền] |
+| Người giữ ngân sách (Thận trọng 1, nhận pitch CP2) | Giữ hài lòng, thận trọng | Lợi ích ròng cơ sở 2,17 triệu đồng/tổ/tháng nếu chuyển được giờ công / rủi ro chi tối đa 18 triệu đồng hoặc hụt 860.000 đồng/tháng ở kịch bản xấu | Chi vượt trần hoặc giờ tiết kiệm chỉ trên giấy, không thực sự chuyển sang kiểm bộ đề | Trình pitch nêu rõ trần 18 triệu đồng, mốc cắt giảm ngày 60 khi vượt 12 triệu đồng và báo cáo ngắn hằng tuần về chi lũy kế cùng giờ thực chuyển; đồng thời xác minh thẩm quyền ký với đơn vị chủ quản | Trước khi khởi chạy; báo hằng tuần và rà mốc ngày 60, 90 |
+| Trưởng an toàn (Thận trọng 2) | Giữ hài lòng, thận trọng | Có bằng chứng định lượng (từ 600 ca trở lên, 0 lỗi nghiêm trọng) trước khi xét Mức 1 / chịu thêm trách nhiệm rà soát và rủi ro an toàn | Lỗi nghiêm trọng (như xe chạy tiếp khi còn vật cản) không được ngắt kịp hoặc hồ sơ thiếu truy vết | Mời dành 4 giờ rà bộ đề, chốt định nghĩa lỗi nghiêm trọng, tiêu chí dừng và kiểm tra trước một hồ sơ mẫu có mã ca, phiên bản và thời điểm ngắt | Trước lô mô phỏng đầu tiên và tổng kết ngày 90 |
+| Trưởng vận hành (Champion 1) | Quản lý chặt, ủng hộ | Giảm thao tác giám sát lặp để chuyển giờ sang kiểm bộ đề / phải bố trí người trực và chịu trách nhiệm xử lý sau khi dừng ca (A trong RACI) | Xếp người trực và rà ngoại lệ làm xáo trộn lịch vận hành hiện tại | Cùng chốt lịch phân ca mô phỏng, quy trình bấm giờ trước và sau, cùng khung giờ rà ngoại lệ để không ảnh hưởng lịch trực chính | Trước khi trình duyệt thử nghiệm và rà hằng tuần |
+| Người trực ca | Quản lý chặt, thận trọng | Giảm thao tác kiểm duyệt thủ công và chủ động quyền ngắt ca / thêm việc bấm giờ, ghi mã ca và ngoại lệ | Không kịp ngắt ca khi xe lỗi, tăng khối lượng ghi chép hoặc bị quy trách nhiệm khi dừng ca | Cho chạy thử một hồ sơ mẫu, diễn tập thao tác ngắt ngay và thống nhất nguyên tắc ngắt trước, Trưởng vận hành xử lý sau (khớp RACI) | Tuần 1, trước lô mô phỏng đầu tiên |
+| Kỹ sư mô phỏng | Thông tin đầy đủ, ủng hộ | Có dữ liệu ca lỗi từ vận hành để cải thiện mô phỏng / thêm công khóa phiên bản và tái hiện lỗi | Hồ sơ ca lỗi thiếu phiên bản hoặc thông số đầu vào nên không tái hiện được | Chốt các trường bắt buộc trong hồ sơ ca (mã ca, phiên bản, đầu vào) và tổng hợp log lỗi gửi định kỳ để tái hiện | Tuần 1 trước khi khóa bộ đề và hằng tuần |
+| Người phụ trách bộ đề | Thông tin đầy đủ, trung lập | Tập đánh giá sạch, tăng độ tin cậy khi xét Mức 1 / thêm việc khóa nhãn và kiểm soát quyền sửa | Tập đánh giá từ 600 ca trở lên bị sửa nhãn tự do hoặc rò rỉ làm sai kết quả | Thống nhất quy tắc khóa nhãn, tách riêng tập ca đánh giá và giao quyền duyệt sửa nhãn (A trong RACI) trước mỗi đợt chạy | Trước lô đầu tiên và mỗi lần cập nhật bộ đề |
+| Các tổ vận hành khác và ban quản lý tuyến | Theo dõi, trung lập | Kế thừa quy trình đã kiểm chứng nếu mở rộng sau 90 ngày / có thể phải thay đổi quy trình về sau | Bị áp dụng quy trình mới khi mở rộng mà chưa nắm kết quả thử nghiệm | Gửi tóm tắt kết quả sau ngày 90 nếu đạt Mức 1 và lấy ý kiến trước khi đề xuất mở rộng sang tổ hoặc tuyến khác | Cuối mốc ngày 90 |
+
+Đầu vào chuyển sớm sang Bài 2 (Pitch): nhóm đề xuất thuyết phục Người giữ ngân sách (cần xác nhận thẩm quyền với đơn vị chủ quản), giải quyết trực tiếp mối lo chi vượt trần 18 triệu đồng và kịch bản xấu hụt 860.000 đồng/tháng, để xin duyệt thử nghiệm mô phỏng 90 ngày cho một tổ vận hành kèm ngưỡng kiểm soát tại ngày 60 và ngày 90.

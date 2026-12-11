@@ -10,7 +10,7 @@
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
 | 1 | Nguyễn Văn Tuấn | 2A202604121 | Trưởng nhóm, điều phối | Chốt bối cảnh dự án, soạn bảng RACI cho CP2, soát bốn bài và đẩy bản cuối lên fork chung. |
-| 2 | Hiệp [bổ sung họ tên] | [điền] | Phụ trách CP1 | Tổng hợp danh sách cá nhân, lập ma trận và chiến lược stakeholder. Gửi sớm cho Thắng người nhóm muốn thuyết phục, mối lo và quyết định cần xin. |
+| 2 | Nguyễn Quang Hiệp | 2A202603509 | Phụ trách CP1 | Tổng hợp danh sách cá nhân, lập ma trận và chiến lược stakeholder. Gửi sớm cho Thắng người nhóm muốn thuyết phục, mối lo và quyết định cần xin. |
 | 3 | Thắng [bổ sung họ tên] | [điền] | Phụ trách CP2 | Viết pitch chính và phản biện, ghép bảng RACI do người điều phối soạn vào bài và kiểm tra người duyệt có đúng thẩm quyền. |
 | 4 | Hùng [bổ sung họ tên] | [điền] | Phụ trách CP3 | Vẽ sơ đồ team, nêu loại team, mục tiêu và xếp thứ tự bổ sung ba vị trí. Gửi Minh vai trò còn thiếu và lý do. |
 | 5 | Minh [bổ sung họ tên] | [điền] | Phụ trách CP4 | Chuẩn bị bảng tổng hợp bốn khía cạnh, thu điểm cá nhân, dẫn thảo luận về chênh lệch và ghi kế hoạch 30 ngày. |
@@ -36,6 +36,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Codex | Đối chiếu bài Day 23–24, hỗ trợ Tuấn phân công, lập danh sách stakeholder, soạn pitch cá nhân và bảng RACI. | Đã dùng rubric để rà cấu trúc RACI và đối chiếu ngưỡng dừng với bài Day 24. Tuấn cần xác nhận vai trò dự kiến với tổ vận hành trước khi áp dụng. |
+| Gemini (Hiệp) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, tham khảo cách sắp xếp trình bày và rà soát diễn đạt cho Bài 1 và pitch cá nhân. | Chọn danh sách 7 stakeholder, chốt vị trí ma trận, chiến lược hành động và nội dung pitch; đối chiếu lại toàn bộ số liệu và vai trò theo bài Day 24 và bảng RACI trong repo. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -57,6 +58,12 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 - Cách áp dụng vào dự án là giao quyền ngắt ca ngay cho người trực, giao trưởng vận hành chịu trách nhiệm xử lý sau khi dừng và yêu cầu điều phối xác minh người ký trước khi gửi hồ sơ xin dùng chính thức.
 - Theo đề nghị của Tuấn, Codex ước lượng [bốn điểm Team Health](report/working/04-diem-ca-nhan.md) từ tiến độ thể hiện trong repo. Minh có thể dùng dòng này khi thảo luận và cập nhật nếu nhóm có quan sát trực tiếp.
+
+### NguyenQuangHiep-2A202603509
+
+- Phụ trách CP1: tổng hợp 6 góc nhìn đầu vào của nhóm và bổ sung nhóm chịu tác động khi mở rộng thành 7 stakeholder, lập ma trận 4 ô, xác định nhóm ưu tiên và xây dựng bảng chiến lược gắn mốc hành động khớp với RACI. Từ kết quả CP1, chốt sớm đầu vào gửi Thắng soạn pitch chính cho Người giữ ngân sách ở CP2, đồng thời hoàn thành hai phần cá nhân là pitch 3 câu cho Trưởng vận hành và chấm điểm Team Health 4 khía cạnh gửi Minh.
+- Bằng chứng đóng góp: [Bài 1 · Stakeholder](report/team/01-stakeholder.md), dòng Nguyễn Quang Hiệp trong [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) và [Điểm Team Health](report/working/04-diem-ca-nhan.md).
+- Điều đã học và cách áp dụng vào dự án: quyền quyết định và mức độ quan tâm hằng ngày là hai trục khác nhau, nên người có chức vụ cao chưa chắc nằm ở nhóm quản lý chặt. Với dự án mới ở bước đề xuất thử nghiệm, nhóm cần ghi rõ những điểm còn là giả định (như thái độ ủng hộ của Trưởng vận hành hay thẩm quyền ký của Người giữ ngân sách) và gắn từng mối lo của stakeholder với hành động cụ thể, có thời điểm và người chịu trách nhiệm thống nhất theo bảng RACI.
 
 ### HoVaTenKhongDau-MSSV
 
