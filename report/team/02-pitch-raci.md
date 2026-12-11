@@ -22,10 +22,12 @@ R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn · I: thôn
 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| [Việc của dự án] | [điền] | [điền] | [điền] | [điền] |
-| [Việc của dự án] | [điền] | [điền] | [điền] | [điền] |
-| [Việc của dự án] | [điền] | [điền] | [điền] | [điền] |
-| Tạm dừng hệ thống | [điền] | [điền] | [điền] | [điền] |
-| Xin quyết định dùng chính thức | [điền] | [điền] | [điền] | [điền] |
+| Khóa nhãn và phiên bản bộ đề trước khi chạy | Kỹ sư mô phỏng | Phụ trách bộ đề | Trưởng an toàn, người trực ca | Trưởng vận hành |
+| Chạy ca và ghi mã ca, phiên bản, ngoại lệ vào hồ sơ | Người trực ca | Trưởng vận hành | Kỹ sư mô phỏng | Phụ trách bộ đề |
+| Đối chiếu chi lũy kế và giờ thực chuyển sang kiểm bộ đề mỗi tuần | Trưởng vận hành | Điều phối dự án | Người trực ca | Người giữ ngân sách |
+| Tạm dừng hệ thống mô phỏng và khóa lượt mới khi có lỗi nghiêm trọng hoặc chi chạm 18 triệu đồng | Người trực ca | Trưởng vận hành | Trưởng an toàn (thống nhất tiêu chí trước đợt thử) | Điều phối dự án, người giữ ngân sách |
+| Xin quyết định dùng chính thức trong phạm vi mô phỏng, lập hồ sơ kết quả và chuyển đơn vị chủ quản | Trưởng vận hành | Điều phối dự án | Trưởng an toàn, phụ trách bộ đề | Người trực ca, kỹ sư mô phỏng |
+
+Đây là phân vai đề xuất cho tổ thử nghiệm. Các vai trò ở cột R và A thuộc tổ dự án. Người trực được ngắt ngay khi chạm ngưỡng. Ở dòng cuối, điều phối chịu trách nhiệm gửi hồ sơ và ghi nhận quyết định. Trước khi gửi, điều phối hỏi đơn vị chủ quản ai có quyền ký. Tại ngày 90, hồ sơ chỉ đề nghị xét Mức 1 nếu đạt ít nhất 600 ca giữ riêng, 0 lỗi nghiêm trọng, ít nhất 95% hồ sơ đầy đủ và chi dưới trần.
 
 Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).

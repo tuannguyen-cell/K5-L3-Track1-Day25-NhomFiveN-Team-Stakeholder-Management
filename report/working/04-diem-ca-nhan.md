@@ -4,4 +4,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Nguyễn Văn Tuấn | 2 | 3 | 3 | 3 | Ước lượng từ repo theo đề nghị của Tuấn. Chất lượng AI có tiêu chí kiểm nhưng chưa có kết quả chạy ca. Về tiến độ, nhóm đã chốt bối cảnh, phân công và RACI. Về tốc độ, đã có đầu ra đầu tiên nhưng chưa đo thời gian hoàn thành một vòng thử. Tinh thần nhóm tạm lấy mức giữa vì chưa có phản hồi trực tiếp từ các thành viên. |

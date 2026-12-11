@@ -1,15 +1,15 @@
 # Thông tin nhóm
 
 - Tên nhóm FiveN
-- Trưởng nhóm và tài khoản GitHub [điền]
+- Trưởng nhóm Nguyễn Văn Tuấn · GitHub @tuannguyen-cell
 - Dự án Shuttle AI · Xe đưa đón tự lái tốc độ thấp trên tuyến nội khu cố định. Nhóm tiếp nối đề xuất Day 24, xin duyệt thử nghiệm mô phỏng 90 ngày với một tổ vận hành, trần chi 18 triệu đồng.
-- [Repo chung của nhóm trên GitHub](https://github.com/tuannguyen-cell/K5-L3-Track1-Day25-NhomFiveN-Stakeholder-Management)
+- [Repo chung của nhóm trên GitHub](https://github.com/tuannguyen-cell/K5-L3-Track1-Day25-NhomFiveN-Team-Stakeholder-Management)
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền họ tên] | [điền] | Điều phối (đề xuất làm trưởng nhóm) | Chốt bối cảnh dự án, soạn bảng RACI 5–6 dòng cho CP2, soát bốn bài và đẩy bản cuối lên fork chung. |
+| 1 | Nguyễn Văn Tuấn | 2A202604121 | Trưởng nhóm, điều phối | Chốt bối cảnh dự án, soạn bảng RACI cho CP2, soát bốn bài và đẩy bản cuối lên fork chung. |
 | 2 | Hiệp [bổ sung họ tên] | [điền] | Phụ trách CP1 | Tổng hợp danh sách cá nhân, lập ma trận và chiến lược stakeholder. Gửi sớm cho Thắng người nhóm muốn thuyết phục, mối lo và quyết định cần xin. |
 | 3 | Thắng [bổ sung họ tên] | [điền] | Phụ trách CP2 | Viết pitch chính và phản biện, ghép bảng RACI do người điều phối soạn vào bài và kiểm tra người duyệt có đúng thẩm quyền. |
 | 4 | Hùng [bổ sung họ tên] | [điền] | Phụ trách CP3 | Vẽ sơ đồ team, nêu loại team, mục tiêu và xếp thứ tự bổ sung ba vị trí. Gửi Minh vai trò còn thiếu và lý do. |
@@ -35,11 +35,28 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| Codex | Đọc đề, gợi ý phân công cho 5 thành viên và đối chiếu bài Day 24 để điền bối cảnh Shuttle AI. | [Nhóm điền sau khi rà soát phân công và bối cảnh.] |
+| Codex | Đối chiếu bài Day 23–24, hỗ trợ Tuấn phân công, lập danh sách stakeholder, soạn pitch cá nhân và bảng RACI. | Đã dùng rubric để rà cấu trúc RACI và đối chiếu ngưỡng dừng với bài Day 24. Tuấn cần xác nhận vai trò dự kiến với tổ vận hành trước khi áp dụng. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.
+
+### NguyenVanTuan-2A202604121
+
+- Chọn tình huống xin duyệt thử Shuttle AI trong mô phỏng, chia đầu việc cho năm thành viên và dùng Codex hỗ trợ soạn [bảng RACI](report/team/02-pitch-raci.md) và [pitch gửi trưởng an toàn](report/working/02-pitch-ca-nhan.md).
+- Đầu vào cá nhân cho Hiệp khi lập ma trận (các mối quan tâm cần kiểm chứng):
+
+  | Stakeholder | Điều cần hỏi khi lập chiến lược |
+  | --- | --- |
+  | Người giữ ngân sách | Bằng chứng nào về giờ công và chi phí đủ để duyệt thử một tổ? |
+  | Trưởng vận hành | Xếp người trực và rà ngoại lệ có ảnh hưởng lịch vận hành hiện tại không? |
+  | Người trực ca | Có thể ngắt ngay và truy lại mã ca khi phát hiện lỗi bằng cách nào? |
+  | Kỹ sư mô phỏng | Cần lưu phiên bản và đầu vào nào để tái hiện ca lỗi? |
+  | Người phụ trách bộ đề | Ai được sửa nhãn và làm sao giữ riêng các ca đánh giá? |
+  | Trưởng an toàn | Hồ sơ nào đủ để xác nhận điều kiện dừng và xét tăng mức tự động? |
+
+- Cách áp dụng vào dự án là giao quyền ngắt ca ngay cho người trực, giao trưởng vận hành chịu trách nhiệm xử lý sau khi dừng và yêu cầu điều phối xác minh người ký trước khi gửi hồ sơ xin dùng chính thức.
+- Theo đề nghị của Tuấn, Codex ước lượng [bốn điểm Team Health](report/working/04-diem-ca-nhan.md) từ tiến độ thể hiện trong repo. Minh có thể dùng dòng này khi thảo luận và cập nhật nếu nhóm có quan sát trực tiếp.
 
 ### HoVaTenKhongDau-MSSV
 
