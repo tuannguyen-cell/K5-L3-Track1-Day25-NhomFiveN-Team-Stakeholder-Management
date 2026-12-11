@@ -11,7 +11,7 @@
 | ---: | --- | --- | --- | --- |
 | 1 | Nguyễn Văn Tuấn | 2A202604121 | Trưởng nhóm, điều phối | Chốt bối cảnh dự án, soạn bảng RACI cho CP2, soát bốn bài và đẩy bản cuối lên fork chung. |
 | 2 | Nguyễn Quang Hiệp | 2A202603509 | Phụ trách CP1 | Tổng hợp danh sách cá nhân, lập ma trận và chiến lược stakeholder. Gửi sớm cho Thắng người nhóm muốn thuyết phục, mối lo và quyết định cần xin. |
-| 3 | Thắng [bổ sung họ tên] | [điền] | Phụ trách CP2 | Viết pitch chính và phản biện, ghép bảng RACI do người điều phối soạn vào bài và kiểm tra người duyệt có đúng thẩm quyền. |
+| 3 | Đào Hồng Thắng | 2A202604076 | Phụ trách CP2 | Viết pitch chính và phản biện, ghép bảng RACI do người điều phối soạn vào bài và kiểm tra người duyệt có đúng thẩm quyền. |
 | 4 | Đoàn Anh Hùng | 2A202603880 | Phụ trách CP3 | Vẽ sơ đồ team, nêu loại team, mục tiêu và xếp thứ tự bổ sung ba vị trí. Gửi Minh vai trò còn thiếu và lý do. |
 | 5 | Minh [bổ sung họ tên] | [điền] | Phụ trách CP4 | Chuẩn bị bảng tổng hợp bốn khía cạnh, thu điểm cá nhân, dẫn thảo luận về chênh lệch và ghi kế hoạch 30 ngày. |
 
@@ -38,6 +38,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Codex | Đối chiếu bài Day 23–24, hỗ trợ Tuấn phân công, lập danh sách stakeholder, soạn pitch cá nhân và bảng RACI. | Đã dùng rubric để rà cấu trúc RACI và đối chiếu ngưỡng dừng với bài Day 24. Tuấn cần xác nhận vai trò dự kiến với tổ vận hành trước khi áp dụng. |
 | Gemini (Hiệp) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, tham khảo cách sắp xếp trình bày và rà soát diễn đạt cho Bài 1 và pitch cá nhân. | Chọn danh sách 7 stakeholder, chốt vị trí ma trận, chiến lược hành động và nội dung pitch; đối chiếu lại toàn bộ số liệu và vai trò theo bài Day 24 và bảng RACI trong repo. |
 | Gemini (Hùng) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, chuẩn hóa sơ đồ Mermaid, rà soát đủ yêu cầu lab và diễn đạt cho Bài 3 cùng ba phần cá nhân. | Tự chọn kiến trúc tập trung, loại team Stream-aligned, 6 vai trò và thứ tự bổ sung 3 vị trí; đối chiếu lại toàn bộ mốc thời gian, trần chi và phân vai theo lộ trình Day 23, bài Day 24 và bảng RACI trong repo. |
+| Claude Code (Thắng) | Hỗ trợ soạn nháp pitch chính, phản biện, phần soát thẩm quyền RACI ở Bài 2, cùng pitch cá nhân và ghi chú điểm Team Health. | Soạn nháp pitch chính, phản biện, đối chiếu từng con số (2,17 triệu đồng, 860.000 đồng/tháng, trần 18 triệu đồng, mốc 12 triệu đồng ngày 60, điều kiện Mức 1) với TEAM.md và bài Day 24. Soát RACI theo CP2.4–CP2.5. Phép tính 860.000 × 3 tháng ≈ 2,58 triệu đồng là suy ra, không phải số đo. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -82,6 +83,23 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 - Bằng chứng đóng góp: [Bài 3 · Thiết kế AI team](report/team/03-ai-team.md), dòng Đoàn Anh Hùng trong [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) và [Điểm Team Health](report/working/04-diem-ca-nhan.md).
 - Điều đã học và cách áp dụng vào dự án: cấu trúc đội ngũ và thứ tự tuyển dụng phải gắn trực tiếp với giai đoạn thử nghiệm và giới hạn ngân sách thay vì tuyển đủ mọi vị trí ngay từ đầu. Với Shuttle AI, việc dùng hình thức hợp tác bán thời gian cho Kỹ sư mô phỏng trong 60 ngày đầu giúp tháo gỡ nút thắt kỹ thuật sớm mà không phá vỡ trần chi 18 triệu đồng, đồng thời giữ vai trò quản lý bộ đề nội bộ cho mốc 6 tháng xét Mức 2.
+
+### DaoHongThang-2A202604076
+
+- Phụ trách CP2: nhận từ Hiệp người nhận pitch (Người giữ ngân sách) và mối lo (chi vượt trần, giờ tiết kiệm chỉ trên giấy). Viết pitch chính theo thứ tự kết luận → lý do → bằng chứng → việc cần quyết định, dùng hai ước tính Day 24 (2,17 triệu đồng/tổ/tháng và hụt 860.000 đồng/tháng) để giải thích vì sao phải bấm giờ và giới hạn chi. Viết một phản biện cùng câu trả lời có hành động. Ghép bảng RACI 5 dòng của Tuấn vào bài và soát thẩm quyền: mỗi dòng đúng một A, có R, AI không làm A, tách việc duyệt thử 90 ngày khỏi quyết định dùng chính thức. Hoàn thành hai phần cá nhân: pitch 3 câu cho Người trực ca và bốn điểm Team Health.
+- Đầu vào cá nhân CP1 (6 stakeholder, nhìn từ góc người viết pitch):
+
+  | Stakeholder | Điều pitch phải trả lời |
+  | --- | --- |
+  | Người giữ ngân sách | Tối đa mất bao nhiêu và khi nào biết sớm là nên dừng? |
+  | Đại diện đơn vị chủ quản | Ai thực sự ký trần 18 triệu đồng và ký quyết định dùng chính thức? |
+  | Trưởng vận hành | Có chấp nhận vai A cho chạy ca và tạm dừng hệ thống không? |
+  | Người trực ca | Ngắt ca có bị quy trách nhiệm không, ghi hồ sơ mất bao lâu? |
+  | Trưởng an toàn | Tiêu chí dừng nào phải chốt trước lô đầu tiên? |
+  | Người phụ trách bộ đề | Giờ "chuyển sang kiểm bộ đề" được ghi nhận bằng mã ca nào? |
+
+- Bằng chứng đóng góp: [Bài 2 · Pitch và RACI](report/team/02-pitch-raci.md), dòng Đào Hồng Thắng trong [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) và [Điểm Team Health](report/working/04-diem-ca-nhan.md).
+- Điều đã học và cách áp dụng vào dự án: với người giữ ngân sách đang thận trọng, pitch thuyết phục hơn khi xin tiền để kiểm tra một con số thay vì hứa con số đó, và khi chỉ rõ khoản mất tối đa cùng điểm cắt sớm. Một điểm nữa: người chuẩn bị hồ sơ không phải người có quyền duyệt. Vì vậy trước khi ghi một stakeholder làm A, nhóm phải hỏi đơn vị chủ quản ai có quyền ký; với Shuttle AI, việc này phải xong trong tuần 1.
 
 ### HoVaTenKhongDau-MSSV
 
