@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | FiveN |
+| Dự án và việc AI hỗ trợ | Shuttle AI dùng AI để điều khiển xe đưa đón tự lái tốc độ thấp trên tuyến nội khu cố định. Tổ vận hành đánh giá xe qua các ca mô phỏng. |
+| Người dùng trực tiếp và người có quyền quyết định | Trong thử nghiệm, tổ vận hành chạy và đánh giá ca mô phỏng. Nhóm tạm chọn người giữ ngân sách thử nghiệm làm người duyệt đề xuất và cần xác nhận thẩm quyền với đơn vị chủ quản. |
+| Giai đoạn hiện tại | Đang đề xuất thử nghiệm mô phỏng 90 ngày với một tổ vận hành, tiếp nối phương án trong bài Day 24. |
+| Vấn đề cần xử lý tiếp | Xin duyệt thử nghiệm với trần chi 18 triệu đồng. Trưởng vận hành theo dõi số ca, lỗi nghiêm trọng, độ đầy đủ của hồ sơ và giờ công thực tế chuyển sang kiểm bộ đề. Dừng ca mới khi xuất hiện lỗi nghiêm trọng hoặc chi chạm trần. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
