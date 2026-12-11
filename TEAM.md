@@ -1,6 +1,6 @@
 # Thông tin nhóm
 
-- Tên nhóm FiveN
+- Tên nhóm NhomFiveN
 - Trưởng nhóm Nguyễn Văn Tuấn · GitHub @tuannguyen-cell
 - Dự án Shuttle AI · Xe đưa đón tự lái tốc độ thấp trên tuyến nội khu cố định. Nhóm tiếp nối đề xuất Day 24, xin duyệt thử nghiệm mô phỏng 90 ngày với một tổ vận hành, trần chi 18 triệu đồng.
 - [Repo chung của nhóm trên GitHub](https://github.com/tuannguyen-cell/K5-L3-Track1-Day25-NhomFiveN-Team-Stakeholder-Management)
@@ -39,13 +39,14 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Gemini (Hiệp) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, tham khảo cách sắp xếp trình bày và rà soát diễn đạt cho Bài 1 và pitch cá nhân. | Chọn danh sách 7 stakeholder, chốt vị trí ma trận, chiến lược hành động và nội dung pitch; đối chiếu lại toàn bộ số liệu và vai trò theo bài Day 24 và bảng RACI trong repo. |
 | Gemini (Hùng) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, chuẩn hóa sơ đồ Mermaid, rà soát đủ yêu cầu lab và diễn đạt cho Bài 3 cùng ba phần cá nhân. | Tự chọn kiến trúc tập trung, loại team Stream-aligned, 6 vai trò và thứ tự bổ sung 3 vị trí; đối chiếu lại toàn bộ mốc thời gian, trần chi và phân vai theo lộ trình Day 23, bài Day 24 và bảng RACI trong repo. |
 | Claude Code (Thắng) | Hỗ trợ soạn nháp pitch chính, phản biện, phần soát thẩm quyền RACI ở Bài 2, cùng pitch cá nhân và ghi chú điểm Team Health. | Soạn nháp pitch chính, phản biện, đối chiếu từng con số (2,17 triệu đồng, 860.000 đồng/tháng, hoàn vốn 8,3 tháng, trần 18 triệu đồng, mốc 12 triệu đồng ngày 60, điều kiện Mức 1) với TEAM.md và bài Day 24. Soát RACI theo CP2.4–CP2.5. |
-| Claude (Hoàng Nhật Minh) | Soạn nháp Bài 4 (tổng hợp điểm, chỗ lệch, kế hoạch 30 ngày), ước lượng điểm Team Health và pitch cá nhân của Minh. | Điểm Team Health dùng đúng phiếu các thành viên đã điền. Vị trí cần hỗ trợ lấy từ Bài 3 của Hùng. Số liệu đối chiếu với bài Day 23–24, có link nguồn. Nhóm cần rà lại trước khi nộp. |
+| Claude (Hoàng Nhật Minh) | Soạn nháp Bài 4 (tổng hợp điểm, chỗ lệch, kế hoạch 30 ngày), ước lượng điểm Team Health và pitch cá nhân của Minh. | Điểm Team Health dùng đúng phiếu các thành viên đã điền. Vị trí cần hỗ trợ lấy từ Bài 3 của Hùng. Số liệu đối chiếu với bài Day 23–24, có link nguồn. Bản nộp giữ nguồn gốc ước lượng và đã đối chiếu điểm tổng hợp với năm phiếu. |
+| Codex (rà bản cuối) | Biên tập bốn bài và pitch nháp của Minh, xuất PDF và rà liên kết. | Đối chiếu lại số liệu với phiếu cá nhân, kiểm bảng RACI và số trang trên file PDF. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
-Mỗi thành viên thêm một mục theo mẫu sau.
-
 ### NguyenVanTuan-2A202604121
+
+- Rà bản nộp với hỗ trợ của Codex, chuẩn hóa bốn bài thành bốn bản PDF một trang và đối chiếu điểm tổng hợp với năm phiếu.
 
 - Chọn tình huống xin duyệt thử Shuttle AI trong mô phỏng, chia đầu việc cho năm thành viên và dùng Codex hỗ trợ soạn [bảng RACI](report/team/02-pitch-raci.md) và [pitch gửi trưởng an toàn](report/working/02-pitch-ca-nhan.md).
 - Đầu vào cá nhân cho Hiệp khi lập ma trận (các mối quan tâm cần kiểm chứng):
@@ -104,12 +105,7 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### HoangNhatMinh-2A202603992
 
+- Sáu stakeholder liên quan đến kế hoạch 30 ngày của Minh gồm người giữ ngân sách (rà chi), trưởng vận hành (xếp lịch), người trực ca (ghi và ngắt ca), kỹ sư mô phỏng (tái hiện lỗi), người phụ trách bộ đề (khóa nhãn) và trưởng an toàn (rà tiêu chí dừng).
 - Phụ trách CP4 và dùng Claude hỗ trợ soạn [Team Health & Growth Plan](report/team/04-team-health-growth.md): tổng hợp điểm của các thành viên, chỉ ra chỗ lệch lớn nhất và lập kế hoạch 30 ngày.
 - Bằng chứng: các file trên và dòng Hoàng Nhật Minh trong [phiếu điểm](report/working/04-diem-ca-nhan.md) và [pitch cá nhân](report/working/02-pitch-ca-nhan.md).
 - Điều đã học: điểm lệch trong Team Health giúp phát hiện điều bảng phân công không cho thấy. Phân công rõ trên giấy chưa có nghĩa việc đã được chia đều, nên nhóm cần một nhịp trao đổi ngắn hằng tuần.
-
-### HoVaTenKhongDau-MSSV
-
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
