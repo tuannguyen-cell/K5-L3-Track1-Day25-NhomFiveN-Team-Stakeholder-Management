@@ -12,7 +12,7 @@
 | 1 | Nguyễn Văn Tuấn | 2A202604121 | Trưởng nhóm, điều phối | Chốt bối cảnh dự án, soạn bảng RACI cho CP2, soát bốn bài và đẩy bản cuối lên fork chung. |
 | 2 | Nguyễn Quang Hiệp | 2A202603509 | Phụ trách CP1 | Tổng hợp danh sách cá nhân, lập ma trận và chiến lược stakeholder. Gửi sớm cho Thắng người nhóm muốn thuyết phục, mối lo và quyết định cần xin. |
 | 3 | Thắng [bổ sung họ tên] | [điền] | Phụ trách CP2 | Viết pitch chính và phản biện, ghép bảng RACI do người điều phối soạn vào bài và kiểm tra người duyệt có đúng thẩm quyền. |
-| 4 | Hùng [bổ sung họ tên] | [điền] | Phụ trách CP3 | Vẽ sơ đồ team, nêu loại team, mục tiêu và xếp thứ tự bổ sung ba vị trí. Gửi Minh vai trò còn thiếu và lý do. |
+| 4 | Đoàn Anh Hùng | 2A202603880 | Phụ trách CP3 | Vẽ sơ đồ team, nêu loại team, mục tiêu và xếp thứ tự bổ sung ba vị trí. Gửi Minh vai trò còn thiếu và lý do. |
 | 5 | Minh [bổ sung họ tên] | [điền] | Phụ trách CP4 | Chuẩn bị bảng tổng hợp bốn khía cạnh, thu điểm cá nhân, dẫn thảo luận về chênh lệch và ghi kế hoạch 30 ngày. |
 
 Cả năm cùng làm ba phần cá nhân theo lịch lab. Mỗi người liệt kê ít nhất 6 stakeholder, viết pitch 3 câu cho một stakeholder khác với pitch chính và tự chấm đủ 4 điểm Team Health từ 1–5. Cuối buổi, mỗi người ghi đóng góp thực tế, bằng chứng và điều đã học vào mục INDIVIDUAL.
@@ -37,6 +37,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | --- | --- | --- |
 | Codex | Đối chiếu bài Day 23–24, hỗ trợ Tuấn phân công, lập danh sách stakeholder, soạn pitch cá nhân và bảng RACI. | Đã dùng rubric để rà cấu trúc RACI và đối chiếu ngưỡng dừng với bài Day 24. Tuấn cần xác nhận vai trò dự kiến với tổ vận hành trước khi áp dụng. |
 | Gemini (Hiệp) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, tham khảo cách sắp xếp trình bày và rà soát diễn đạt cho Bài 1 và pitch cá nhân. | Chọn danh sách 7 stakeholder, chốt vị trí ma trận, chiến lược hành động và nội dung pitch; đối chiếu lại toàn bộ số liệu và vai trò theo bài Day 24 và bảng RACI trong repo. |
+| Gemini (Hùng) | Dùng để tra cứu nhanh tiêu chí chấm điểm trong rubric, chuẩn hóa sơ đồ Mermaid, rà soát đủ yêu cầu lab và diễn đạt cho Bài 3 cùng ba phần cá nhân. | Tự chọn kiến trúc tập trung, loại team Stream-aligned, 6 vai trò và thứ tự bổ sung 3 vị trí; đối chiếu lại toàn bộ mốc thời gian, trần chi và phân vai theo lộ trình Day 23, bài Day 24 và bảng RACI trong repo. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -64,6 +65,23 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Phụ trách CP1: tổng hợp 6 góc nhìn đầu vào của nhóm và bổ sung nhóm chịu tác động khi mở rộng thành 7 stakeholder, lập ma trận 4 ô, xác định nhóm ưu tiên và xây dựng bảng chiến lược gắn mốc hành động khớp với RACI. Từ kết quả CP1, chốt sớm đầu vào gửi Thắng soạn pitch chính cho Người giữ ngân sách ở CP2, đồng thời hoàn thành hai phần cá nhân là pitch 3 câu cho Trưởng vận hành và chấm điểm Team Health 4 khía cạnh gửi Minh.
 - Bằng chứng đóng góp: [Bài 1 · Stakeholder](report/team/01-stakeholder.md), dòng Nguyễn Quang Hiệp trong [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) và [Điểm Team Health](report/working/04-diem-ca-nhan.md).
 - Điều đã học và cách áp dụng vào dự án: quyền quyết định và mức độ quan tâm hằng ngày là hai trục khác nhau, nên người có chức vụ cao chưa chắc nằm ở nhóm quản lý chặt. Với dự án mới ở bước đề xuất thử nghiệm, nhóm cần ghi rõ những điểm còn là giả định (như thái độ ủng hộ của Trưởng vận hành hay thẩm quyền ký của Người giữ ngân sách) và gắn từng mối lo của stakeholder với hành động cụ thể, có thời điểm và người chịu trách nhiệm thống nhất theo bảng RACI.
+
+### DoanAnhHung-2A202603880
+
+- Phụ trách CP3: thiết kế cấu trúc đội ngũ AI theo mô hình tập trung và loại team Stream-aligned, vẽ sơ đồ phối hợp 6 vai trò, đối chiếu khoảng trống nhân sự ở hiện tại và mốc 6 tháng xét Mức 2, đồng thời xếp thứ tự bổ sung 3 vị trí bám sát cổng chi 12 triệu đồng ở ngày 60 và trần 18 triệu đồng. Từ kết quả CP3, gửi sớm cho Minh vị trí ưu tiên cần hỗ trợ trong 30 ngày (Kỹ sư mô phỏng theo hình thức hợp tác bán thời gian) để ghép vào CP4, cùng đủ ba phần cá nhân gồm danh sách 6 stakeholder đầu vào, pitch 3 câu cho Kỹ sư mô phỏng và điểm Team Health 4 khía cạnh.
+- Đầu vào cá nhân CP1 (6 stakeholder, mối lo, lợi ích và điểm cần xác minh):
+
+  | Stakeholder | Lợi ích / mối lo hoặc xung đột cần kiểm tra |
+  | --- | --- |
+  | Người giữ ngân sách | Được lợi nếu lợi ích ròng đạt 2,17 triệu đồng/tổ/tháng; lo chi vượt trần 18 triệu đồng hoặc hụt 860.000 đồng/tháng nếu giờ tiết kiệm không chuyển sang kiểm bộ đề. |
+  | Trưởng vận hành | Giảm thao tác lặp khi mô phỏng; lo xung đột lịch phân ca trực và gánh trách nhiệm xử lý sau dừng ca (vai A trong RACI). |
+  | Người trực ca | Chủ động ngắt ca khi xe lỗi; lo tăng việc bấm giờ, ghi mã ca và bị quy trách nhiệm khi phải dừng hệ thống giữa lượt. |
+  | Kỹ sư mô phỏng | Có log thực tế từ tổ vận hành để cải thiện mô phỏng; lo thiếu mã ca, phiên bản và tham số đầu vào nên không tái hiện được ca lỗi. |
+  | Người phụ trách bộ đề | Giữ sạch tập đánh giá từ 600 ca trở lên; lo nhãn bị sửa tự do hoặc trộn lẫn tập kiểm thử làm sai kết quả xét Mức 1. |
+  | Trưởng an toàn | Có số liệu định lượng trước khi xét Mức 1; lo lỗi nghiêm trọng không được ngắt kịp hoặc hồ sơ thiếu bằng chứng truy vết. |
+
+- Bằng chứng đóng góp: [Bài 3 · Thiết kế AI team](report/team/03-ai-team.md), dòng Đoàn Anh Hùng trong [Pitch cá nhân](report/working/02-pitch-ca-nhan.md) và [Điểm Team Health](report/working/04-diem-ca-nhan.md).
+- Điều đã học và cách áp dụng vào dự án: cấu trúc đội ngũ và thứ tự tuyển dụng phải gắn trực tiếp với giai đoạn thử nghiệm và giới hạn ngân sách thay vì tuyển đủ mọi vị trí ngay từ đầu. Với Shuttle AI, việc dùng hình thức hợp tác bán thời gian cho Kỹ sư mô phỏng trong 60 ngày đầu giúp tháo gỡ nút thắt kỹ thuật sớm mà không phá vỡ trần chi 18 triệu đồng, đồng thời giữ vai trò quản lý bộ đề nội bộ cho mốc 6 tháng xét Mức 2.
 
 ### HoVaTenKhongDau-MSSV
 
